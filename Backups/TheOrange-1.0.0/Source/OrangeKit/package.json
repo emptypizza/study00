@@ -1,0 +1,1 @@
+{"name":"gg-hf-the-orange-art","version":"1.0.0","private":true,"description":"Offline texture baker for The Orange","scripts":{"art":"node art.cjs"},"dependencies":{"@resvg/resvg-js":"2.6.2","opentype.js":"1.3.4","pngjs":"7.0.0"}}

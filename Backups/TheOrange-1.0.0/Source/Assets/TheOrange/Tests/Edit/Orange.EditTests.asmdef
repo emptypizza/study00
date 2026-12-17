@@ -1,0 +1,1 @@
+{"name":"Orange.EditTests","rootNamespace":"NightOrchard.Tests","references":["Orange.Model","Orange.Runtime","Orange.Editor"],"includePlatforms":["Editor"],"optionalUnityReferences":["TestAssemblies"],"autoReferenced":false,"defineConstraints":["UNITY_INCLUDE_TESTS"]}

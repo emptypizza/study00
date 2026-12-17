@@ -1,0 +1,1 @@
+{"name":"Orange.Editor","rootNamespace":"NightOrchard","references":["Orange.Model","Orange.Runtime","UnityEngine.UI","Unity.InputSystem"],"includePlatforms":["Editor"]}
